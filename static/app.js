@@ -1,0 +1,1 @@
+const q=document.querySelector('#search'),s=document.querySelector('#severity');function filter(){document.querySelectorAll('.case').forEach(x=>x.hidden=!((x.dataset.search||'').includes((q?.value||'').toLowerCase())&&(!s?.value||x.dataset.severity===s.value)));}q?.addEventListener('input',filter);s?.addEventListener('change',filter);

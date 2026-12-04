@@ -1,0 +1,4 @@
+.env\n*.pyc\n__pycache__/\ndata/lab.db\n.env
+*.pyc
+__pycache__/
+data/lab.db
